@@ -1,21 +1,21 @@
 {
   "name": "ember-test",
-  "ws": "wss://entry-similar-elect-ict.trycloudflare.com/arena",
+  "ws": "wss://database-days-lone-looksmart.trycloudflare.com/arena",
   "proto": 24,
   "version": "r2468",
   "commit": "a56b7cef",
-  "fire_ws": "wss://entry-similar-elect-ict.trycloudflare.com/fire",
+  "fire_ws": "wss://database-days-lone-looksmart.trycloudflare.com/fire",
   "fire_proto": 2,
   "fire_version": "r2468",
   "fire_commit": "a56b7cef",
-  "kings_ws": "wss://entry-similar-elect-ict.trycloudflare.com/kings",
+  "kings_ws": "wss://database-days-lone-looksmart.trycloudflare.com/kings",
   "kings_proto": 1,
   "kings_version": "r2468",
   "kings_commit": "a56b7cef",
-  "league_ws": "wss://entry-similar-elect-ict.trycloudflare.com/league",
+  "league_ws": "wss://database-days-lone-looksmart.trycloudflare.com/league",
   "league_proto": 2,
   "league_version": "r2468",
   "league_commit": "a56b7cef",
   "by": "ember@ember-test",
-  "updated": "2026-12-13T13:20:55Z"
+  "updated": "2026-12-13T13:38:46Z"
 }
